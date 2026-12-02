@@ -95,16 +95,19 @@ for (let i = 0; i < bacteria.length; i++) {
 
 
 
-
+/**
+ * Define a class called bacteria
+ */
 class Bacteria {
+    // The constructor runs when a new object is created
     constructor(x, y, size, growing) {
-        this.x = x;
-        this.y = y;
-        this.size = size;
-        this.growing = growing;
-        this.color = color(0, 216, 85);
-        this.lifespan = random(200, 1000);
-        this.alpha = 200
+        this.x = x; // x position
+        this.y = y; // y position
+        this.size = size; // size of bacteria
+        this.growing = growing; // growth rate  
+        this.color = color(0, 216, 85); // color of hazard
+        this.lifespan = random(200, 1000); // lifespan, bacteria dies when 0 is reached
+        this.alpha = 200 // opacity, bacteria dies when 0 is reached
     }
 
     grow() {
@@ -180,17 +183,21 @@ class Bacteria {
 
 }
 
-class Hazard {
-    constructor(x, y, size, velocityx, velocityy, energy) {
-        this.x = x;
-        this.y = y;
-        this.size = size;
-        this.color = color(255, 91, 45);
-        this.velocityx = velocityx;
-        this.velocityy = velocityy;
-        this.energy = energy;
-        this.alpha = 200
 
+/**
+ * Define a class called hazard
+ */
+class Hazard {
+    // The constructor runs when a new object is created
+    constructor(x, y, size, velocityx, velocityy, energy) {
+        this.x = x; // x position
+        this.y = y; // y position
+        this.size = size; // size of hazard
+        this.color = color(255, 91, 45); // color of hazard
+        this.velocityx = velocityx; // velocity value on x
+        this.velocityy = velocityy; // velocity value on y
+        this.energy = energy; // energy earned by eating, hazard dies when 0 is reached
+        this.alpha = 200 // opacity, earned by eating, hazard dies when 0 is reached
     }
 
 
