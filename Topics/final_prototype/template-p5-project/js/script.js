@@ -19,6 +19,9 @@ function setup() {
 function draw() {
     background(255);
 
+    console.log(bacteria.length);
+
+
 
     for (let i = hazard.length - 1; i >= 0; i--) {
         hazard[i].draw();
@@ -26,14 +29,13 @@ function draw() {
 
 
         let intersect = false;
+
         for (let j = 0; j < hazard.length; j++) {
             if (i != j && hazard[i].intersects(hazard[j])) {
                 intersect = true;
             }
         }
-        if (intersect) {
-            console.log("birth");
-        }
+
 
 
         if (hazard[i].x < -20 || hazard[i].energy < 0 || hazard[i].alpha < 0) {
@@ -41,7 +43,7 @@ function draw() {
         }
 
         if (intersect && random(1) < 0.02) {
-            let hazardbaby = new Hazard(hazard[i].x + random(-10, 10), hazard[i].y + random(-10, 10), random(10, 35), random(-1.5, 1.5), random(-1.5, 1.5), 200);
+            let hazardbaby = new Hazard(hazard[i].x + random(-10, 10), hazard[i].y + random(-10, 10), random(5, 15), random(-1.5, 1.5), random(-1.5, 1.5), 200);
             hazard.push(hazardbaby);
         }
     }
@@ -61,6 +63,12 @@ function draw() {
         }
     }
 
+    push();
+    textSize(20);
+    fill(0);
+    text("population of greens: " + bacteria.length, 350, 570);
+    text("population of reds: " + hazard.length, 350, 545);
+    pop();
 
 }
 
@@ -151,7 +159,7 @@ class Bacteria {
                     b.alpha = 300
                 }
 
-                if (b.size > 200) {
+                if (b.size > 100) {
                     b.x = -100;
 
                 }
@@ -177,7 +185,7 @@ class Hazard {
         this.x = x;
         this.y = y;
         this.size = size;
-        this.color = color(255, 0, 0);
+        this.color = color(255, 91, 45);
         this.velocityx = velocityx;
         this.velocityy = velocityy;
         this.energy = energy;
@@ -220,7 +228,7 @@ class Hazard {
     intersects(otherhazard) {
 
         const d = dist(this.x, this.y, otherhazard.x, otherhazard.y);
-        const overlap = (d < this.size / 2 + otherhazard.size / 2 && this.size > 40 && otherhazard.size > 40);
+        const overlap = (d < this.size / 2 + otherhazard.size / 2 && this.size > 30 && otherhazard.size > 30 && otherhazard.alpha > 50 && this.alpha > 50);
 
         if (overlap) {
             return true;
@@ -237,7 +245,7 @@ class Hazard {
 function keyPressed() {
 
 
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 2; i++) {
         let hazardbaby = new Hazard(random(0, 600), random(0, 600), random(10, 35), random(-1.5, 1.5), random(-1.5, 1.5), 200);
         hazard.push(hazardbaby);
     }
