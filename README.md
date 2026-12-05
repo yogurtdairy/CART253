@@ -8,6 +8,10 @@ journal
 ---
 [Read my weekly journals here](https://github.com/yogurtdairy/CART253/blob/main/journal.md)
 
+[Read my final prototype journals here](https://github.com/yogurtdairy/CART253/blob/main/final_proto_journal.md)
+
+
+
 Prototyping: Instructions
 ---
 ### Prototype 1
