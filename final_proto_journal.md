@@ -22,7 +22,15 @@ Finally, thank you to [the coding train](https://www.youtube.com/@TheCodingTrain
 
 ## Presentation week
 
+This week I mostly spent my time perfecting the balancing of some of the behaviors and values of the red species, such as the size of the babies, the size at death and what conditions need to be met for a birth to occur. I did attempt to make the red species only eat the greens that are within a certain size range (using abs) compared to the size of the reds, but I did not like how little the reds would be eating, which caused them to die extremely quickly even if I increased the range (plus I did not like how it looked visually) so I scrapped this feature and went back to how it originally was, where the reds can only eat greens that aren't too much bigger than them. 
 
-## Final submission week
+For next week I seriously doubt I will have much time to finalize my prototype beyond what I have right now, as I leave on a trip on Tuesday, but I might still make some slight adjustments if I feel the need. The project is currently functional and besides some small slightly annoying parts (like the greens now being able to be spawned anymore if all of them die while the reds still can) it does what I intend it to do, and comment-wise I have also already finished organizing everything. Go forth into the world, Animalcule!
+
+Overall, I am happy with the current state of my project! While it isn't perfect and I know with infinite time at my disposal I could take this whole concept so much further, I do think that this project really shows how much I have learned and grown this semester. I have mentioned in an earlier journal how I got really motivated to work on my slot machine prototype after I realized I finally have the necessary knowledge/skills to be able to make it happen while I wasn't able to back when I first started off with JavaScript. Well, I would say that that's also the case for this prototype in a way. I know very well that I wouldn't have been able to achieve all of the cool behaviors that I have given my bacteria if I had decided to take on this project during my early journey. 
+
+I think what really pushed me to improve this semester was Pippin's weekly feedback. I realized quickly that I shouldn't underestimate any parts of the process, not just the final result, because it is quite easy to lose points in the weekly prototypes. Looking back on my older comments on my first few prototypes, I realize how embarrassing many of them are because I didn't take them as seriously as I should, and same goes for my commits. Overall, Pippin's feedbacks really taught me a good work ethic, and consequently helped me improved in all aspects of my process. I have made peace with Github Pages and they are no longer my enemy <3
+I really do enjoy working with JavaScript and the p5 library, it is probably one of the languages that most fits with how my brain is wired (unlike things like coding with blocks like in Scratch or cords like in Max MSP) and I do not regret taking this course at all. Thank you Pippin and thank you friend Joel for being good company!
+
+
 
 
