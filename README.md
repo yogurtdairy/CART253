@@ -136,6 +136,17 @@ Prototyping: Instructions
 [view prototype 3 code here](https://github.com/yogurtdairy/CART253/blob/main/Topics/arrays-prototype-3/template-p5-project/js/script.js)    |
 [view prototype 3 visual here](https://yogurtdairy.github.io/CART253/Topics/arrays-prototype-3/template-p5-project/)
 
+# Final Prototype
+[reflective journals](https://github.com/yogurtdairy/CART253/blob/main/final_proto_journal.md)
+
+### Animalcule
+![Animalcule]()
+
+[view final prototype code here](https://github.com/yogurtdairy/CART253/tree/main/Topics/final_prototype/template-p5-project)    |
+[view final prototype visual here](https://yogurtdairy.github.io/CART253/Topics/final_prototype/template-p5-project/)
+
+
+
 
 
 
