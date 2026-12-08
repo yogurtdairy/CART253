@@ -140,7 +140,7 @@ Prototyping: Instructions
 [reflective journals](https://github.com/yogurtdairy/CART253/blob/main/final_proto_journal.md)
 
 ### Animalcule
-![Animalcule]()
+![Animalcule](https://github.com/yogurtdairy/CART253/blob/main/images/final-proto.png?raw=true)
 
 [view final prototype code here](https://github.com/yogurtdairy/CART253/tree/main/Topics/final_prototype/template-p5-project)    |
 [view final prototype visual here](https://yogurtdairy.github.io/CART253/Topics/final_prototype/template-p5-project/)
